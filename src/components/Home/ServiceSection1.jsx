@@ -48,6 +48,13 @@ const services = [
   },
 ];
 
+const serviceNavigation = [
+  { label: "Interior Design", to: "/interior-design" },
+  { label: "Architecture", to: "/architecture" },
+  { label: "Turnkey Solution", to: "/turnkey-solution" },
+  { label: "Project Management", to: "/project-management" },
+];
+
 const ServiceSection1 = () => {
   return (
     <section
@@ -375,7 +382,7 @@ const ServiceSection1 = () => {
 
       {/* =====================================================
           STACKING SERVICES CARDS
-      ====================================================== */}
+          ====================================================== */}
 
       <div
         className="
@@ -400,6 +407,18 @@ const ServiceSection1 = () => {
           min-[1441px]:px-[30px]
         "
       >
+        <nav className="flex w-full flex-wrap items-center justify-start gap-3 pb-[12px] pt-[18px] md:pt-[10px] lg:pt-[8px]">
+          {serviceNavigation.map((item) => (
+            <Link
+              key={item.label}
+              to={item.to}
+              className="inline-flex items-center rounded-full border border-[#CFA45E] px-[7px] py-[3px] font-['Playfair_Display'] text-[12px] text-black no-underline transition-colors hover:bg-[#CFA45E] hover:text-white sm:text-[16px]"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+
         {services.map((service, index) => (
           <div
             key={service.number}

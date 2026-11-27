@@ -357,7 +357,7 @@ const Header = () => {
 
             {/* BLOG */}
 
-            <NavLink
+            {/* <NavLink
               to="/blog"
               className={() => desktopNavClass(isActive("/blog"))}
             >
@@ -374,11 +374,11 @@ const Header = () => {
                   "
                 />
               )}
-            </NavLink>
+            </NavLink> */}
 
             {/* AWARDS & PUBLICATION */}
 
-            <NavLink
+            {/* <NavLink
               to="/awardpublication"
               className={() => desktopNavClass(isActive("/awardpublication"))}
             >
@@ -395,7 +395,7 @@ const Header = () => {
                   "
                 />
               )}
-            </NavLink>
+            </NavLink> */}
 
             {/* PROJECTS */}
 
@@ -420,7 +420,7 @@ const Header = () => {
 
             {/* GALLERY */}
 
-            <NavLink
+            {/* <NavLink
               to="/gallery"
               className={() => desktopNavClass(isActive("/gallery"))}
             >
@@ -437,11 +437,11 @@ const Header = () => {
                   "
                 />
               )}
-            </NavLink>
+            </NavLink> */}
 
             {/* CONTACT */}
 
-            <NavLink
+            {/* <NavLink
               to="/contact"
               className={() => desktopNavClass(isActive("/contact"))}
             >
@@ -458,7 +458,7 @@ const Header = () => {
                   "
                 />
               )}
-            </NavLink>
+            </NavLink> */}
           </div>
         </div>
 
@@ -816,23 +816,23 @@ const Header = () => {
 
           {/* BLOG */}
 
-          <NavLink
+          {/* <NavLink
             to="/blog"
             onClick={closeMobileMenu}
             className={() => mobileNavClass(isActive("/blog"))}
           >
             Blog
-          </NavLink>
+          </NavLink> */}
 
           {/* AWARDS & PUBLICATION */}
 
-          <NavLink
+          {/* <NavLink
             to="/awardpublication"
             onClick={closeMobileMenu}
             className={() => mobileNavClass(isActive("/awardpublication"))}
           >
             Awards & Publication
-          </NavLink>
+          </NavLink> */}
 
           {/* PROJECTS */}
 
@@ -846,23 +846,23 @@ const Header = () => {
 
           {/* GALLERY */}
 
-          <NavLink
+          {/* <NavLink
             to="/gallery"
             onClick={closeMobileMenu}
             className={() => mobileNavClass(isActive("/gallery"))}
           >
             Gallery
-          </NavLink>
+          </NavLink> */}
 
           {/* CONTACT */}
 
-          <NavLink
+          {/* <NavLink
             to="/contact"
             onClick={closeMobileMenu}
             className={() => mobileNavClass(isActive("/contact"))}
           >
             Contact
-          </NavLink>
+          </NavLink> */}
 
           {/* MOBILE QUOTE BUTTON */}
 

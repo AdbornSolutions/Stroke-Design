@@ -30,14 +30,14 @@ const Home = () => {
           <HeroSlider />
         </motion.div>
 
-        <motion.div
+        {/* <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={fadeUp}
         >
           <AboutSection />
-        </motion.div>
+        </motion.div> */}
 
         <motion.div
           initial="hidden"
