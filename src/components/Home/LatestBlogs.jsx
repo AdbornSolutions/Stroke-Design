@@ -1,11 +1,12 @@
-import blogImage1 from "../../assets/blog-image-1.webp";
-import blogImage2 from "../../assets/blog-image-2.webp";
-import blogImage3 from "../../assets/blog-image-3.webp";
+import blogImage1 from "../../assets/optimized/blog-image-1.webp";
+import blogImage2 from "../../assets/optimized/blog-image-2.webp";
+import blogImage3 from "../../assets/optimized/blog-image-3.webp";
 
 const blogPosts = [
   {
     id: 1,
     image: blogImage1,
+    category: "Electrical & Lighting",
     date: "June 2, 2025",
     author: "By Admin",
     title: "Innovative Interior Ideas To Refresh Your Living Space",
@@ -15,6 +16,7 @@ const blogPosts = [
   {
     id: 2,
     image: blogImage2,
+    category: "Accessories",
     date: "June 2, 2025",
     author: "By Admin",
     title: "Transform Your Home With The Modern Interior Desig...",
@@ -24,6 +26,7 @@ const blogPosts = [
   {
     id: 3,
     image: blogImage3,
+    category: "Electrical & Lighting",
     date: "June 2, 2025",
     author: "By Admin",
     title: "Elevate Every Corner With Sleek Interior Concepts",
@@ -53,7 +56,6 @@ const LatestBlogs = () => {
         max-sm:pb-[30px]
       "
     >
-
       {/* =====================================================
           HEADER
       ===================================================== */}
@@ -73,7 +75,6 @@ const LatestBlogs = () => {
           py-12
         "
       >
-
         {/* ===================================================
             LEFT DECORATIVE AREA
         =================================================== */}
@@ -89,7 +90,6 @@ const LatestBlogs = () => {
             max-[640px]:w-[150px]
           "
         >
-
           {/* Horizontal line */}
 
           <span
@@ -109,7 +109,6 @@ const LatestBlogs = () => {
               max-[640px]:w-[200px]
             "
           />
-
 
           {/* Vertical line */}
 
@@ -133,7 +132,6 @@ const LatestBlogs = () => {
               max-[640px]:h-[67px]
             "
           />
-
 
           {/* =================================================
               BADGE
@@ -178,7 +176,6 @@ const LatestBlogs = () => {
               max-[640px]:text-[10px]
             "
           >
-
             <span
               className="
                 block
@@ -197,14 +194,9 @@ const LatestBlogs = () => {
               "
             />
 
-            <span>
-              Straight From The Newroom
-            </span>
-
+            <span>Straight From The Newroom</span>
           </div>
-
         </div>
-
 
         {/* ===================================================
             MAIN HEADING
@@ -222,7 +214,6 @@ const LatestBlogs = () => {
             max-[640px]:pt-[10px]
           "
         >
-
           <h2
             className="
               m-0
@@ -247,7 +238,6 @@ const LatestBlogs = () => {
               max-[380px]:text-[23px]
             "
           >
-
             <span
               className="
                 block
@@ -259,7 +249,6 @@ const LatestBlogs = () => {
               Take a look at
             </span>
 
-
             <span
               className="
                 block
@@ -268,288 +257,42 @@ const LatestBlogs = () => {
                 max-[640px]:whitespace-normal
               "
             >
-
-              <span className="text-[#CAA05C]">
-                our latest blog
-              </span>
-
-              {" "}&amp; articles.
-
+              <span className="text-[#CAA05C]">our latest blog</span> &amp;
+              articles.
             </span>
-
           </h2>
-
         </div>
-
       </div>
 
-
-      {/* =====================================================
-          BLOG CARDS
-      ===================================================== */}
-
-      <div
-        className="
-          mx-auto
-          mt-[8px]
-          grid
-          w-full
-          max-w-[1270px]
-          grid-cols-3
-          items-start
-          gap-x-[31px]
-
-          max-xl:gap-x-[24px]
-
-          max-lg:gap-x-[18px]
-
-          max-md:grid-cols-1
-          max-md:gap-y-[30px]
-          max-md:mt-[10px]
-
-          max-sm:gap-y-[28px]
-        "
-      >
-
-        {blogPosts.map((post, index) => {
-
-          const featured = index === 1;
-
-          return (
-            <article
-              key={post.id}
-              className="
-                group
-                w-full
-                min-w-0
-              "
-            >
-
-              {/* =================================================
-                  BLOG IMAGE
-              ================================================= */}
-
-              <div
-                className={`
-                  relative
-                  w-full
-                  overflow-hidden
-                  rounded-[12px]
-                  bg-[#D9D9D9]
-
-                  ${
-                    featured
-                      ? `
-                        h-[465px]
-
-                        max-xl:h-[480px]
-                        max-lg:h-[430px]
-
-                        max-md:h-[380px]
-
-                        max-sm:h-[280px]
-
-                        max-[480px]:h-[235px]
-                      `
-                      : `
-                        h-[282px]
-
-                        max-xl:h-[260px]
-                        max-lg:h-[235px]
-
-                        max-md:h-[320px]
-
-                        max-sm:h-[280px]
-
-                        max-[480px]:h-[235px]
-                      `
-                  }
-                `}
-              >
-
-                <img loading="lazy" decoding="async"
-                  src={post.image}
-                  alt={post.title}
-                  draggable={false}
-                  className="
-                    absolute
-                    inset-0
-                    h-full
-                    w-full
-                    object-cover
-                    object-center
-
-                    transition-transform
-                    duration-500
-                    ease-out
-
-                    group-hover:scale-[1.02]
-                  "
-                />
-
-
-                {/* =================================================
-                    FEATURED CARD OVERLAY
-                ================================================= */}
-
-                {featured && (
-                  <div
-                    className="
-                      pointer-events-none
-                      absolute
-                      inset-0
-                      bg-gradient-to-t
-                      from-black/65
-                      via-black/5
-                      to-transparent
-                    "
-                  />
-                )}
-
-
-                {/* =================================================
-                    FEATURED CARD CONTENT
-                ================================================= */}
-
-                {featured && (
-                  <div
-                    className="
-                      absolute
-                      bottom-0
-                      left-0
-                      right-0
-                      z-10
-
-                      p-[18px]
-
-                      max-sm:p-[15px]
-                    "
-                  >
-
-                    <div
-                      className="
-                        mb-[5px]
-                        text-[12px]
-                        font-normal
-                        leading-[1.2]
-                        text-white
-
-                        max-sm:text-[10px]
-                      "
-                    >
-                      {post.date}{" "}
-                      <span className="opacity-70">
-                        •
-                      </span>{" "}
-                      {post.author}
-                    </div>
-
-
-                    <h3
-                      className="
-                        m-0
-                        max-w-[95%]
-
-                        font-[Arial,Helvetica,sans-serif]
-                        text-[13px]
-                        font-bold
-                        leading-[1.25]
-                        text-white
-
-                        max-sm:text-[11px]
-                      "
-                    >
-                      {post.title}
-                    </h3>
-
-                  </div>
-                )}
-
-              </div>
-
-
-              {/* =================================================
-                  NORMAL CARD CONTENT
-              ================================================= */}
-
-              {!featured && (
-                <div
-                  className="
-                    pt-[4px]
-                    font-[Arial,Helvetica,sans-serif]
-                  "
-                >
-
-                  {/* DATE */}
-
-                  <div
-                    className="
-                      text-[12px]
-                      font-normal
-                      leading-[1.25]
-                      text-[#111111]
-
-                      max-sm:text-[11px]
-                    "
-                  >
-                    {post.date}{" "}
-                    <span>
-                      •
-                    </span>{" "}
-                    {post.author}
-                  </div>
-
-
-                  {/* TITLE */}
-
-                  <h3
-                    className="
-                      m-0
-                      mt-[4px]
-
-                      font-[Arial,Helvetica,sans-serif]
-                      text-[13px]
-                      font-bold
-                      leading-[1.25]
-                      text-[#000000]
-
-                      max-sm:text-[12px]
-                    "
-                  >
-                    {post.title}
-                  </h3>
-
-
-                  {/* DESCRIPTION */}
-
-                  <p
-                    className="
-                      m-0
-                      mt-[3px]
-                      max-w-[430px]
-
-                      font-[Arial,Helvetica,sans-serif]
-                      text-[12px]
-                      font-normal
-                      leading-[1.45]
-                      text-[#111111]
-
-                      max-sm:max-w-full
-                      max-sm:text-[11px]
-                      max-sm:leading-[1.45]
-                    "
-                  >
-                    {post.description}
-                  </p>
-
-                </div>
-              )}
-
-            </article>
-          );
-
-        })}
-
+      {/* BLOG CARDS — 3 equal cards as in the reference */}
+      <div className="mx-auto mt-2 grid w-full max-w-[1400px] grid-cols-1 gap-x-[14px] gap-y-8 sm:grid-cols-3 min-[700px]:grid-cols-3 lg:gap-x-6">
+        {blogPosts.map((post) => (
+          <article key={post.id} className="group min-w-0">
+            <div className="relative aspect-[1.78/1] w-full overflow-hidden rounded-[12px] bg-[#E6E6E6]">
+              <img
+                src={post.image}
+                alt={post.title}
+                loading="lazy"
+                decoding="async"
+                className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+              <span className="absolute left-[5px] top-[6px] max-w-[calc(100%-10px)] rounded-full bg-[#CAA05C] px-[8px] py-[5px] font-[Arial,Helvetica,sans-serif] text-[9px] leading-none text-white sm:text-[10px]">
+                {post.category}
+              </span>
+            </div>
+            <div className="pt-[7px] font-[Arial,Helvetica,sans-serif] text-black">
+              <p className="m-0 text-[9px] leading-[1.25] sm:text-[10px]">
+                {post.date} <span aria-hidden="true">•</span> {post.author}
+              </p>
+              <h3 className="m-0 mt-[5px] max-w-[340px] text-[14px] font-bold leading-[1.13] lg:text-[17px]">
+                {post.title}
+              </h3>
+              <p className="m-0 mt-[9px] max-w-[360px] text-[9px] leading-[1.2] sm:text-[10px] lg:text-[12px]">
+                {post.description}
+              </p>
+            </div>
+          </article>
+        ))}
       </div>
     </section>
   );

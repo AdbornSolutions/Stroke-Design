@@ -1,4 +1,5 @@
-import { m } from "framer-motion";
+
+import { motion } from "framer-motion";
 
 import AboutIntro from "../components/Home/AboutIntro";
 import AboutSection from "../components/Home/AboutSection";
@@ -22,13 +23,13 @@ const Home = () => {
   return (
     <div>
       <main>
-        <m.div
+        <motion.div
           initial="hidden"
           animate="visible"
           variants={fadeUp}
         >
           <HeroSlider />
-        </m.div>
+        </motion.div>
 
         <motion.div
           initial="hidden"
@@ -36,89 +37,80 @@ const Home = () => {
           viewport={viewport}
           variants={fadeUp}
         >
-          <AboutSection />
+          <ServiceSection1 />
         </motion.div>
 
-        <m.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={viewport}
-          variants={fadeUp}
-        >
-          <ServiceSection1 />
-        </m.div>
-
-        <m.div
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={fadeUp}
         >
           <AboutIntro />
-        </m.div>
+        </motion.div>
 
-        <m.div
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={fadeUp}
         >
           <ServiceSection2 />
-        </m.div>
+        </motion.div>
 
-        <m.div
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={fadeUp}
         >
           <HowWeWork />
-        </m.div>
+        </motion.div>
 
-        <m.div
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={fadeUp}
         >
           <OurExperts />
-        </m.div>
+        </motion.div>
 
-        <m.div
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={fadeUp}
         >
           <Testimonials />
-        </m.div>
+        </motion.div>
 
-        <m.div
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={fadeUp}
         >
           <LatestBlogs />
-        </m.div>
+        </motion.div>
 
-        <m.div
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={scaleIn}
         >
           <StrokesReels />
-        </m.div>
+        </motion.div>
 
-        <m.div
+        <motion.div
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
           variants={fadeUp}
         >
           <ImageGallery />
-        </m.div>
+        </motion.div>
       </main>
     </div>
   );

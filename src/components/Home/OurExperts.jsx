@@ -1,4 +1,4 @@
-import expertsImage from "../../assets/experts.webp";
+import expertsImage from "../../assets/optimized/experts.webp";
 
 const OurExperts = () => {
   return (
@@ -231,180 +231,37 @@ const OurExperts = () => {
       {/* =====================================================
           EXPERTS — ALTERNATING TWO-ROW LAYOUT
       ====================================================== */}
-
-      <section
-        className="
-          w-full
-          overflow-hidden
- 
-          pb-[45px]
-
-          sm:pb-[55px]
-
-          md:pb-[65px]
-
-          lg:pb-[70px]
-        "
-      >
-        <div
-          className="
-            mx-auto
-            grid
-            w-full
-            max-w-[1400px]
-            items-center
-
-            grid-cols-1
-
-            px-4
-
-            sm:px-6
-
-            md:px-8
-            gap-[35px]
-
-            md:grid-cols-[1fr_1fr]
-            md:gap-[30px]
-
-            lg:grid-cols-[0.95fr_1.05fr_1fr]
-            lg:items-center
-            lg:gap-[16px]
-            lg:px-10
-
-            xl:grid-cols-[0.95fr_1.05fr_1fr]
-            xl:gap-[16px]
-            xl:px-12
-          "
-        >
-          {/* =================================================
-              LEFT EXPERT
-          ================================================== */}
-
-          <div
-            className="
-              w-full
-              max-w-[430px]
-              justify-self-center
-
-              md:max-w-[430px]
-              md:justify-self-start
-
-              lg:max-w-[410px]
-            "
-          >
-            {/* Name */}
-            <h3
-              className="
-                m-0
-                p-0
-
-                font-['Playfair_Display']
-                text-[34px]
-                font-semibold
-                leading-[1.08]
-                text-black
-
-                sm:text-[38px]
-
-                md:text-[40px]
-
-                lg:text-[38px]
-
-                xl:text-[40px]
-              "
-            >
-              Ar. Ujwal Nimgade
-            </h3>
-
-            {/* Designation */}
-            <p
-              className="
-                mt-[12px]
-                mb-0
-
-                font-[Arial,sans-serif]
-                text-[13px]
-                font-normal
-                uppercase
-                leading-none
-                tracking-[0.2px]
-                text-black
-
-                sm:text-[14px]
-
-                lg:text-[13px]
-              "
-            >
-              PRINCIPAL ARCHITECT
-            </p>
-
-            {/* Description */}
-            <p
-              className="
-                mt-[19px]
-                mb-0
-
-                text-justify
-
-                font-[Arial,sans-serif]
-                text-[14px]
-                font-normal
-                leading-[1.85]
-                text-[#333333]
-
-                sm:text-[15px]
-                sm:leading-[1.75]
-
-                md:text-[14px]
-                md:leading-[1.8]
-
-                lg:text-[14px]
-                lg:leading-[1.85]
-              "
-            >
-              Founder of SDS has worked on a variety of projects across India.
-              His extensive attention to concept development & detailing brings
-              out unique and innovative ideas and hence enriches the project in
-              a very personalised manner.
-              <br />
-              With an experience of more than 17 years, he achieves a good
-              balance between design concept and functionality, which is a very
-              crucial aspect for modern projects. His passion for design and
-              client-focused approach brings great value to their works.
-            </p>
-          </div>
-
-          {/* =================================================
-              CENTER IMAGE
-          ================================================== */}
-
-          <div
-            className="
-              relative
-              w-full
-              max-w-[400px]
-              justify-self-center
-
-              md:col-span-1
-
-              lg:max-w-[400px]
-              lg:justify-self-center
-            "
-          >
-            <div
-              className="
-                relative
-                aspect-[1.05/1]
-                w-full
-                overflow-hidden
-                rounded-[15px]
-
-                sm:rounded-[16px]
-
-                lg:rounded-[16px]
-              "
-            >
+      <div className="w-full bg-[#F7F7F7] pb-10 sm:pb-14 lg:pb-20">
+        <div className="mx-auto flex w-full max-w-[1400px] flex-col gap-8 px-4 sm:px-6 md:gap-[15px] md:px-[5%] lg:gap-10 xl:px-12">
+          {/* ROW 1: Ujwal details on the left, image on the right */}
+          <article className="grid grid-cols-1 items-start gap-5 md:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] md:gap-[10%]">
+            <div className="min-w-0 pt-1">
+              <h3 className="m-0 font-['Playfair_Display'] text-[28px] font-semibold leading-[1.12] tracking-[-0.5px] text-black sm:text-[32px] md:text-[clamp(25px,3.5vw,42px)]">
+                Ar. Ujwal Nimgade
+              </h3>
+              <p className="mb-0 mt-[6px] font-[Arial,sans-serif] text-[11px] font-normal uppercase leading-[1.2] text-black sm:text-[12px]">
+                PRINCIPAL ARCHITECT
+              </p>
+              <div className="mt-[9px] space-y-[10px] font-[Arial,sans-serif] text-[12px] font-normal leading-[1.2] text-black sm:text-[13px] sm:leading-[1.35] lg:text-[14px] lg:leading-[1.4]">
+                <p className="m-0">
+                  Founder of SDS has worked on a variety of projects across
+                  India. His extensive attention to concept development &amp;
+                  detailing brings out unique and innovative ideas and hence
+                  enriches the project in a very personalised manner.
+                </p>
+                <p className="m-0">
+                  With an experience of more than 17 years, he achieves a good
+                  balance between design concept and functionality, which is a
+                  very crucial aspect for modern projects. His passion for
+                  design and client-focused approach brings great value to their
+                  works.
+                </p>
+              </div>
+            </div>
+            <div className="w-full max-w-[430px] justify-self-center overflow-hidden rounded-[14px] md:justify-self-end">
               <img
+                src={expertsImage}
+                alt="Ar. Ujwal Nimgade and Id. Bhuvaneshwari Nimgade in their studio"
                 loading="lazy"
                 decoding="async"
                 className="block aspect-[1.05/1] w-full object-cover object-center"
