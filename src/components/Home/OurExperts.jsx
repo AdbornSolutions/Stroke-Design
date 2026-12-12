@@ -171,9 +171,7 @@ const OurExperts = () => {
         "
               />
 
-              <span>
-                Amazing Design <span className="block md:inline">Team</span>
-              </span>
+              <span>The Team</span>
             </div>
           </div>
 
@@ -221,7 +219,7 @@ const OurExperts = () => {
           lg:whitespace-nowrap
         "
               >
-                Meet the <span className="text-[#CAA05C]">Our Experts</span>
+                About <span className="text-[#CAA05C]">the Founders</span>
               </span>
             </h2>
           </div>
@@ -244,17 +242,34 @@ const OurExperts = () => {
               </p>
               <div className="mt-[9px] space-y-[10px] font-[Arial,sans-serif] text-[12px] font-normal leading-[1.2] text-black sm:text-[13px] sm:leading-[1.35] lg:text-[14px] lg:leading-[1.4]">
                 <p className="m-0">
-                  Founder of SDS has worked on a variety of projects across
-                  India. His extensive attention to concept development &amp;
-                  detailing brings out unique and innovative ideas and hence
-                  enriches the project in a very personalised manner.
+                  With over 17 years of professional experience and a diverse
+                  portfolio of projects across India, the founder of Strokes
+                  Design Studio brings a deep passion for architecture and a
+                  strong commitment to design excellence.
                 </p>
+                <br />
                 <p className="m-0">
-                  With an experience of more than 17 years, he achieves a good
-                  balance between design concept and functionality, which is a
-                  very crucial aspect for modern projects. His passion for
-                  design and client-focused approach brings great value to their
-                  works.
+                  His approach to architecture is driven by a keen interest in
+                  exploring spaces, understanding their context and translating
+                  ideas into meaningful built environments. With a strong
+                  emphasis on conceptual development, spatial planning and
+                  meticulous detailing, he strives to create architecture that
+                  is distinctive, functional and timeless.
+                </p>
+                <br />
+                <p className="m-0">
+                  He believes that great architecture goes beyond aesthetics; it
+                  is about understanding people, responding to the environment
+                  and creating spaces that enrich everyday experiences. His
+                  ability to balance creative vision with practical
+                  functionality, combined with a personalised and client-centric
+                  approach, lends each project its own identity.
+                </p>
+                <br />
+                <p className="m-0">
+                  Through SDS, he continues to explore innovative design
+                  possibilities, bringing together creativity, technical
+                  precision and a genuine love for architecture.
                 </p>
               </div>
             </div>
@@ -282,23 +297,47 @@ const OurExperts = () => {
             </div>
             <div className="order-1 min-w-0 pt-1 md:order-2">
               <h3 className="m-0 font-['Playfair_Display'] text-[28px] font-semibold leading-[1.12] tracking-[-0.5px] text-black sm:text-[32px] md:text-[clamp(25px,3.5vw,42px)]">
-                Id. Bhuvaneshwari Nimgade
+                ID Bhuvaneshwari Nimgade
               </h3>
               <p className="mb-0 mt-[6px] font-[Arial,sans-serif] text-[11px] font-normal uppercase leading-[1.2] text-black sm:text-[12px]">
-                PRINCIPAL DESIGNER
+                PRINCIPAL DESIGNER | CO-FOUNDER, SDS
               </p>
-              <p className="m-0 mt-[16px] font-[Arial,sans-serif] text-[12px] font-normal leading-[1.2] text-black sm:text-[13px] sm:leading-[1.35] lg:text-[14px] lg:leading-[1.4]">
-                Co-Founder of SDS has an extensive experience in the design and
-                development of contemporary residential, retail, commercial, and
-                hospitality interior projects. She is a versatile designer with
-                an ability to effortlessly conceive elegant concepts and then
-                translate them into functional and inspiring spaces. Her core
-                design forte is spatial planning by functional requirements with
-                innovative ideas. She adopts a design style which covers the
-                vast spectrum of traditional, rustic, vernacular to ultra modern
-                and contemporary style of Interior Design, which is suitable to
-                client's perception and aspirations.
-              </p>
+              <div className="m-0 mt-[16px] font-[Arial,sans-serif] text-[12px] font-normal leading-[1.2] text-black sm:text-[13px] sm:leading-[1.35] lg:text-[14px] lg:leading-[1.4]">
+                <p className="m-0">
+                  As Co-Founder and Principal Designer of Strokes Design Studio,
+                  Bhuvaneshwari brings extensive experience in the
+                  conceptualisation and development of residential, retail,
+                  commercial and hospitality interior projects.
+                </p>
+                <br />
+                <p className="m-0">
+                  With a strong passion for interior design, her expertise lies
+                  in transforming spaces through intelligent space planning,
+                  creative concepts and thoughtful detailing. She approaches
+                  every project with a keen understanding of spatial
+                  relationships, functionality, aesthetics, materials, textures
+                  and lighting, ensuring that every element contributes to a
+                  cohesive design experience.
+                </p>
+                <br />
+                <p className="m-0">
+                  Her design sensibility is versatile, allowing her to explore
+                  diverse styles ranging from traditional, rustic and vernacular
+                  expressions to contemporary and ultra-modern interiors. She
+                  believes that successful interior design goes beyond visual
+                  appeal; it is about creating spaces that respond to the
+                  client's lifestyle, functional needs and individual
+                  aspirations.
+                </p>
+                <br />
+                <p className="m-0">
+                  Her personalised and detail-oriented approach brings together
+                  creativity and practicality, resulting in interiors that are
+                  distinctive, harmonious and timeless. Through SDS, she strives
+                  to create meaningful interior environments that enhance the
+                  way people experience and interact with spaces.
+                </p>
+              </div>
             </div>
           </article>
         </div>

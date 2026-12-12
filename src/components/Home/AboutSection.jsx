@@ -248,19 +248,15 @@ const AboutSection = () => {
             >
               {/* FIRST LINE */}
               <span className="block lg:whitespace-nowrap">
-                <span>We Shape </span>
-                <span className="text-[#CAA05C]">Interior Design,</span>
+                <span>We bring </span>
+                <span className="text-[#CAA05C]">architecture and</span>
               </span>
 
               {/* SECOND LINE */}
               <span className="block lg:whitespace-nowrap">
-                <span className="text-[#CAA05C]">Crafting</span>
+                <span className="text-[#CAA05C]">Interior</span>
 
-                <span> Timeless and Inspiring</span>
-
-                <br className="hidden lg:block" />
-
-                <span> Spaces</span>
+                <span> to life</span>
               </span>
             </h2>
           </div>

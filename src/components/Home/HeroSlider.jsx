@@ -19,20 +19,22 @@ const HeroSlider = () => {
     let interval = null;
     const update = () => {
       if (visible && !document.hidden && !reducedMotion.matches) {
-        if (interval === null) interval = setInterval(() => {
-          setCurrentSlide(prev => (prev + 1) % slides.length);
-        }, 5000);
+        if (interval === null)
+          interval = setInterval(() => {
+            setCurrentSlide((prev) => (prev + 1) % slides.length);
+          }, 5000);
       } else if (interval !== null) {
         clearInterval(interval);
         interval = null;
       }
     };
-    const observer = "IntersectionObserver" in window
-      ? new IntersectionObserver(([entry]) => {
-          visible = entry.isIntersecting;
-          update();
-        })
-      : null;
+    const observer =
+      "IntersectionObserver" in window
+        ? new IntersectionObserver(([entry]) => {
+            visible = entry.isIntersecting;
+            update();
+          })
+        : null;
     if (sectionRef.current) observer?.observe(sectionRef.current);
     document.addEventListener("visibilitychange", update);
     reducedMotion.addEventListener("change", update);
@@ -109,7 +111,10 @@ const HeroSlider = () => {
               />
 
               {/* Dark Overlay */}
-              <div aria-hidden="true" className="absolute inset-0 bg-black/35" />
+              <div
+                aria-hidden="true"
+                className="absolute inset-0 bg-black/35"
+              />
             </div>
           );
         })}
@@ -173,7 +178,7 @@ const HeroSlider = () => {
             lg:px-[7%]
           "
         >
-          <div className="pointer-events-auto max-w-[680px]">
+          <div className="pointer-events-auto max-w-[850px]">
             {/* SMALL HEADING */}
 
             <p
@@ -197,7 +202,7 @@ const HeroSlider = () => {
 
             <h1
               className="
-                max-w-[680px]
+                max-w-[850px]
                 font-sans
                 text-[42px]
                 font-bold
@@ -208,13 +213,11 @@ const HeroSlider = () => {
                 sm:text-[52px]
 
                 md:text-[62px]
-
-                lg:text-[70px]
               "
             >
-              Find Your Inspired
+              Throughtful Spaces Timeless
               <br />
-              Interior Design
+              Design Meaningful Experiences
             </h1>
 
             {/* DESCRIPTION + BUTTON */}

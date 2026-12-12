@@ -1,34 +1,29 @@
-
 import { motion } from "framer-motion";
 
 import AboutIntro from "../components/Home/AboutIntro";
-import AboutSection from "../components/Home/AboutSection";
 import HeroSlider from "../components/Home/HeroSlider";
 import HowWeWork from "../components/Home/HowWeWork";
 import ImageGallery from "../components/Home/ImageGallery";
 import LatestBlogs from "../components/Home/LatestBlogs";
 import OurExperts from "../components/Home/OurExperts";
-import ServiceSection1 from "../components/Home/ServiceSection1";
 import ServiceSection2 from "../components/Home/OurProjects";
+import ServiceSection1 from "../components/Home/ServiceSection1";
 import StrokesReels from "../components/Home/StrokesReels";
 import Testimonials from "../components/Home/Testimonials";
 
-import {
-  fadeUp,
-  scaleIn,
-  viewport,
-} from "../components/MotionVariants";
+import AboutSection from "../components/Home/AboutSection";
+import { fadeUp, scaleIn, viewport } from "../components/MotionVariants";
 
 const Home = () => {
   return (
     <div>
       <main>
-        <motion.div
-          initial="hidden"
-          animate="visible"
-          variants={fadeUp}
-        >
+        <motion.div initial="hidden" animate="visible" variants={fadeUp}>
           <HeroSlider />
+        </motion.div>
+
+        <motion.div initial="hidden" animate="visible" variants={fadeUp}>
+          <AboutSection />
         </motion.div>
 
         <motion.div

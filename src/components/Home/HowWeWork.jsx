@@ -1,29 +1,30 @@
-import GalleryImage from "../Gallery/GalleryImage";
 import processImage from "../../assets/optimized/how-we-work.webp";
+import GalleryImage from "../Gallery/GalleryImage";
 
 const processSteps = [
   {
     number: "01",
-    title: "Initial Consultation",
+    title: "Discover & Understand",
     description:
-      "We begin by understanding your vision, goals, and needs, followed Antra.",
+      "Understanding the client's vision, requirements, site context and project aspirations.",
   },
   {
     number: "02",
-    title: "Design & Planning",
+    title: "Conceptualise & Explore",
     description:
-      "Our team creates detailed designs that reflect your requirements.",
+      "Developing creative concepts, spatial ideas and design directions that balance aesthetics and functionality.",
   },
   {
     number: "03",
-    title: "Implementation",
-    description: "With carefully selected contractors, we manage every phase.",
+    title: "Design & Develop",
+    description:
+      "Translating concepts into detailed designs, material selections, technical drawings and coordinated solutions.",
   },
   {
     number: "04",
-    title: "Project Handover",
+    title: "Execute & Deliver",
     description:
-      "Upon completion, we conduct a thorough review, making sure all details.",
+      "Overseeing design implementation, maintaining quality and attention to detail to bring the vision to life.",
   },
 ];
 
@@ -289,19 +290,7 @@ const HowWeWork = () => {
                 min-[1160px]:whitespace-nowrap
               "
             >
-              Description <span className="text-[#CAA05C]">Architecture</span>
-            </span>
-
-            {/* Second line */}
-            <span
-              className="
-                block
-
-                min-[1160px]:whitespace-nowrap
-              "
-            >
-              <span className="text-[#CAA05C]">process for</span> exceptional
-              <br />results
+              SDS <span className="text-[#CAA05C]">Design Approach</span>
             </span>
           </h2>
         </div>
@@ -339,9 +328,11 @@ const HowWeWork = () => {
               lg:leading-[1.15]
             "
           >
-            Our portfolio showcases a diverse range of projects, from
-            beautifully crafted residential spaces to functional and stylish
-            commercial interiors.
+            Our design approach is rooted in thoughtful planning, creative
+            exploration, and attention to detail. We balance aesthetics,
+            functionality, and context to create spaces that are purposeful,
+            meaningful, and enduring. Every project is a collaborative journey
+            from vision to reality.
           </p>
         </div>
       </div>
@@ -407,7 +398,8 @@ const HowWeWork = () => {
                 w-full
               "
             >
-              <GalleryImage aspectRatio={1.4287020109689215}
+              <GalleryImage
+                aspectRatio={1.4287020109689215}
                 loading="lazy"
                 decoding="async"
                 src={processImage}

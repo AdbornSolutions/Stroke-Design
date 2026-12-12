@@ -470,17 +470,10 @@ const Testimonials = () => {
             "
           >
             <span className="block">
-              Here’s what{" "}
+              Words from{" "}
               <span className="text-[#CAA05C]">
-                Warm Words Our
+                Our Clients
               </span>
-            </span>
-
-            <span className="block">
-              <span className="text-[#CAA05C]">
-                Clients
-              </span>{" "}
-              Say
             </span>
           </h2>
         </div>

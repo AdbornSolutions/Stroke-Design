@@ -246,7 +246,7 @@ const LatestBlogs = () => {
                 max-[640px]:whitespace-normal
               "
             >
-              Take a look at
+              Discover what's new
             </span>
 
             <span
@@ -257,8 +257,7 @@ const LatestBlogs = () => {
                 max-[640px]:whitespace-normal
               "
             >
-              <span className="text-[#CAA05C]">our latest blog</span> &amp;
-              articles.
+              <span className="text-[#CAA05C]">on our blog</span>
             </span>
           </h2>
         </div>

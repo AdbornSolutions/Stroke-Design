@@ -1,5 +1,6 @@
 import GalleryImage from "../Gallery/GalleryImage";
 import { Link } from "react-router-dom";
+import { useState } from "react";
 
 import image1 from "../../assets/optimized/hero-2.webp";
 import image2 from "../../assets/optimized/hero-3.webp";
@@ -53,13 +54,21 @@ const services = [
 ];
 
 const serviceNavigation = [
-  { label: "Interior Design", to: "/interior-design" },
-  { label: "Architecture", to: "/architecture" },
-  { label: "Turnkey Solution", to: "/turnkey-solution" },
-  { label: "Project Management", to: "/project-management" },
+  { label: "Architecture", items: [
+    { label: "Residential", to: "/residential" }, { label: "Commercial", to: "/commercial" },
+    { label: "Hospitality", to: "/services" }, { label: "Institutional", to: "/services" }, { label: "Industrial", to: "/services" },
+  ] },
+  { label: "Interior Design", items: [
+    { label: "Apartments", to: "/interior" }, { label: "Offices & corporate spaces", to: "/commercial" },
+    { label: "Boutique cafes", to: "/commercial" }, { label: "Banquets", to: "/commercial" }, { label: "Clinics & wellness", to: "/commercial" },
+  ] },
+  { label: "Master Planning / Renovation", items: [
+    { label: "Government projects", to: "/services" }, { label: "Wildlife projects", to: "/services" }, { label: "Renovation", to: "/renovation" },
+  ] },
 ];
-
 const ServiceSection1 = () => {
+  const [openDropdown, setOpenDropdown] = useState(null);
+
   return (
     <section
       id="services"
@@ -411,17 +420,34 @@ const ServiceSection1 = () => {
           min-[1441px]:px-[30px]
         "
       >
-        <nav className="flex w-full flex-wrap items-center justify-start gap-3 pb-[12px] pt-[18px] md:pt-[10px] lg:pt-[8px]">
+        <div className="flex w-full flex-wrap items-center justify-start gap-3 pb-[12px] pt-[18px] md:pt-[10px] lg:pt-[8px]">
           {serviceNavigation.map((item) => (
-            <Link
-              key={item.label}
-              to={item.to}
-              className="inline-flex items-center rounded-full border border-[#CFA45E] px-[7px] py-[3px] font-['Playfair_Display'] text-[12px] text-black no-underline transition-colors hover:bg-[#CFA45E] hover:text-white sm:text-[16px]"
-            >
-              {item.label}
-            </Link>
+            <div key={item.label} className="group relative">
+              <button
+                type="button"
+                aria-expanded={openDropdown === item.label}
+                onClick={() => setOpenDropdown((current) => current === item.label ? null : item.label)}
+                className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#CFA45E] bg-transparent px-[10px] py-[6px] font-['Playfair_Display'] text-[14px] font-semibold text-black transition-colors hover:bg-[#CFA45E] hover:text-white sm:text-[16px]"
+              >
+                {item.label}
+                <svg className={`h-3 w-3 transition-transform ${openDropdown === item.label ? "rotate-180" : ""}`} viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="m2 4 4 4 4-4" stroke="currentColor" strokeWidth="1.5" />
+                </svg>
+              </button>
+              {openDropdown === item.label && (
+                <ul className="absolute left-0 top-full z-40 mt-2 min-w-[220px] space-y-2 rounded-xl border border-[#CAA05C] bg-white p-4 font-[Arial,sans-serif] text-[14px] text-black shadow-lg">
+                  {item.items.map((entry) => (
+                    <li key={entry.label}>
+                      <Link className="block rounded px-2 py-1 hover:bg-[#F7F7F7] hover:text-[#9B763A]" to={entry.to} onClick={() => setOpenDropdown(null)}>
+                        {entry.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
           ))}
-        </nav>
+        </div>
 
         {services.map((service, index) => (
           <div
@@ -680,7 +706,7 @@ const ServiceSection1 = () => {
     sm:text-[16px]
   "
               >
-                <span>More About Us</span>
+                <span>Explore services</span>
 
                 <span
                   className="
